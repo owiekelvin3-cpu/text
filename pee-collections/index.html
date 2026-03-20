@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="theme-color" content="#C8102E"/>
+<meta name="mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-title" content="Pee Collections"/>
+<title>Pee Collections | Provision Store – Benin City</title>
+<meta name="description" content="Fresh Nigerian food items at the best prices. Evbuomoma Market, Benin City. Order via WhatsApp: 08064603756"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+<link rel="stylesheet" href="assets/css/main.css"/>
+</head>
+<body>
+
+<div id="pgbar"></div>
+
+<!-- NAV -->
+<nav class="topnav" id="topnav">
+  <div class="nav-brand">
+    <div class="nav-lc"><i class="fa-solid fa-store"></i></div>
+    <div class="nav-bt">
+      <div class="nm" data-store-name>Pee Collections</div>
+      <div class="sb">Provision Store · Benin City</div>
+    </div>
+  </div>
+  <div class="nav-links-d">
+    <a href="#home" class="active"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="#about"><i class="fa-solid fa-circle-info"></i> About</a>
+    <a href="#products"><i class="fa-solid fa-basket-shopping"></i> Products</a>
+    <a href="#reviews"><i class="fa-solid fa-star"></i> Reviews</a>
+    <a href="#location"><i class="fa-solid fa-location-dot"></i> Location</a>
+    <a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a>
+  </div>
+  <div class="nav-right">
+    <button class="cart-ic" id="cartBtn" aria-label="Open cart">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span class="cdot" id="cdot">0</span>
+    </button>
+    <button class="ham" id="ham" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu" id="mobMenu">
+  <a href="#home"     onclick="closeNav()"><i class="fa-solid fa-house"></i> Home</a>
+  <a href="#about"    onclick="closeNav()"><i class="fa-solid fa-circle-info"></i> About Us</a>
+  <a href="#products" onclick="closeNav()"><i class="fa-solid fa-basket-shopping"></i> Products</a>
+  <a href="#reviews"  onclick="closeNav()"><i class="fa-solid fa-star"></i> Reviews</a>
+  <a href="#location" onclick="closeNav()"><i class="fa-solid fa-location-dot"></i> Our Location</a>
+  <a href="#contact"  onclick="closeNav()"><i class="fa-solid fa-envelope"></i> Contact</a>
+  <a onclick="openCart();closeNav()"><i class="fa-solid fa-cart-shopping"></i> View Cart</a>
+  <a href="#" data-wa-link class="mob-wa"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+</div>
+
+<!-- ANNOUNCEMENT -->
+<div class="ann">
+  <div class="ann-dot"></div>
+  <p id="annp"><i class="fa-solid fa-bell"></i> <strong>Welcome to Pee Collections!</strong> Order via WhatsApp · <strong data-store-phone>08064603756</strong></p>
+</div>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hd1"></div><div class="hd2"></div>
+  <div class="htag"><i class="fa-solid fa-flag"></i> Evbuomoma Market · Benin City</div>
+  <h1 class="hh1">Your Favourite<br><em data-store-tagline>Provision Store</em></h1>
+  <p class="hp">Fresh food items, quality provisions & everyday essentials.<br>
+    <strong>Shop authentic Nigerian foodstuff</strong> at the best prices.<br>
+    Order easily via WhatsApp — fast &amp; reliable!</p>
+  <div class="hbtns">
+    <a href="#products" class="btn-w"><i class="fa-solid fa-bag-shopping"></i> Shop Now</a>
+    <a href="#" data-wa-link class="btn-g"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+  </div>
+  <div class="hstats">
+    <div><div class="sn">500+</div><div class="sl">Customers</div></div>
+    <div><div class="sn">80+</div><div class="sl">Products</div></div>
+    <div><div class="sn">5.0 <i class="fa-solid fa-star" style="font-size:1.4rem;color:var(--gold-b)"></i></div><div class="sl">Rating</div></div>
+    <div><div class="sn">3+</div><div class="sl">Years Open</div></div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="tw"><div class="ti">
+  <span class="tc"><i class="fa-solid fa-seedling"></i> Ofada Rice</span>
+  <span class="tc"><i class="fa-solid fa-wheat-awn"></i> Garri</span>
+  <span class="tc"><i class="fa-solid fa-circle-dot"></i> Oloyin Beans</span>
+  <span class="tc"><i class="fa-solid fa-droplet"></i> Palm Oil</span>
+  <span class="tc"><i class="fa-solid fa-bowl-food"></i> Semovita</span>
+  <span class="tc"><i class="fa-solid fa-utensils"></i> Indomie</span>
+  <span class="tc"><i class="fa-solid fa-leaf"></i> Egusi</span>
+  <span class="tc"><i class="fa-solid fa-pepper-hot"></i> Banga Spice</span>
+  <span class="tc"><i class="fa-solid fa-fish"></i> Stockfish</span>
+  <span class="tc"><i class="fa-solid fa-shrimp"></i> Crayfish</span>
+  <span class="tc"><i class="fa-solid fa-mortar-pestle"></i> Dawadawa</span>
+  <span class="tc"><i class="fa-solid fa-jar"></i> Yam Flour</span>
+  <span class="tc"><i class="fa-solid fa-seedling"></i> Ofada Rice</span>
+  <span class="tc"><i class="fa-solid fa-wheat-awn"></i> Garri</span>
+  <span class="tc"><i class="fa-solid fa-circle-dot"></i> Oloyin Beans</span>
+  <span class="tc"><i class="fa-solid fa-droplet"></i> Palm Oil</span>
+  <span class="tc"><i class="fa-solid fa-bowl-food"></i> Semovita</span>
+  <span class="tc"><i class="fa-solid fa-utensils"></i> Indomie</span>
+  <span class="tc"><i class="fa-solid fa-leaf"></i> Egusi</span>
+  <span class="tc"><i class="fa-solid fa-pepper-hot"></i> Banga Spice</span>
+  <span class="tc"><i class="fa-solid fa-fish"></i> Stockfish</span>
+  <span class="tc"><i class="fa-solid fa-shrimp"></i> Crayfish</span>
+  <span class="tc"><i class="fa-solid fa-mortar-pestle"></i> Dawadawa</span>
+  <span class="tc"><i class="fa-solid fa-jar"></i> Yam Flour</span>
+</div></div>
+
+<!-- ABOUT -->
+<section id="about" class="sec">
+  <div class="abg">
+    <div class="ab-img rvl">
+      <div style="height:100%;background:linear-gradient(135deg,#8B0A1E 0%,#C8102E 50%,#D4A017 100%);display:flex;align-items:center;justify-content:center;padding:20px;">
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;width:100%;">
+          <div style="background:rgba(255,255,255,.12);border-radius:14px;padding:14px;text-align:center;"><i class="fa-solid fa-seedling" style="font-size:1.8rem;color:rgba(255,255,255,.85)"></i><div style="font-size:.6rem;color:rgba(255,255,255,.7);margin-top:6px;font-weight:700">Rice</div></div>
+          <div style="background:rgba(255,255,255,.12);border-radius:14px;padding:14px;text-align:center;"><i class="fa-solid fa-droplet" style="font-size:1.8rem;color:rgba(255,255,255,.85)"></i><div style="font-size:.6rem;color:rgba(255,255,255,.7);margin-top:6px;font-weight:700">Palm Oil</div></div>
+          <div style="background:rgba(255,255,255,.12);border-radius:14px;padding:14px;text-align:center;"><i class="fa-solid fa-wheat-awn" style="font-size:1.8rem;color:rgba(255,255,255,.85)"></i><div style="font-size:.6rem;color:rgba(255,255,255,.7);margin-top:6px;font-weight:700">Garri</div></div>
+          <div style="background:rgba(255,255,255,.12);border-radius:14px;padding:14px;text-align:center;"><i class="fa-solid fa-circle-dot" style="font-size:1.8rem;color:rgba(255,255,255,.85)"></i><div style="font-size:.6rem;color:rgba(255,255,255,.7);margin-top:6px;font-weight:700">Beans</div></div>
+          <div style="background:rgba(255,255,255,.18);border-radius:14px;padding:14px;text-align:center;border:2px solid rgba(255,255,255,.3);"><i class="fa-solid fa-store" style="font-size:1.7rem;color:#fff"></i><div style="font-size:.58rem;color:rgba(255,255,255,.9);margin-top:6px;font-weight:800">Pee Collections</div></div>
+          <div style="background:rgba(255,255,255,.12);border-radius:14px;padding:14px;text-align:center;"><i class="fa-solid fa-leaf" style="font-size:1.8rem;color:rgba(255,255,255,.85)"></i><div style="font-size:.6rem;color:rgba(255,255,255,.7);margin-top:6px;font-weight:700">Egusi</div></div>
+          <div style="background:rgba(255,255,255,.12);border-radius:14px;padding:14px;text-align:center;"><i class="fa-solid fa-jar" style="font-size:1.8rem;color:rgba(255,255,255,.85)"></i><div style="font-size:.6rem;color:rgba(255,255,255,.7);margin-top:6px;font-weight:700">Yam Flour</div></div>
+          <div style="background:rgba(255,255,255,.12);border-radius:14px;padding:14px;text-align:center;"><i class="fa-solid fa-shrimp" style="font-size:1.8rem;color:rgba(255,255,255,.85)"></i><div style="font-size:.6rem;color:rgba(255,255,255,.7);margin-top:6px;font-weight:700">Crayfish</div></div>
+          <div style="background:rgba(255,255,255,.12);border-radius:14px;padding:14px;text-align:center;"><i class="fa-solid fa-pepper-hot" style="font-size:1.8rem;color:rgba(255,255,255,.85)"></i><div style="font-size:.6rem;color:rgba(255,255,255,.7);margin-top:6px;font-weight:700">Pepper</div></div>
+        </div>
+      </div>
+      <div class="ab-tag"><i class="fa-solid fa-location-dot"></i> Evbuomoma Market<br><strong>Benin City, Edo State</strong></div>
+      <div class="ab-fl"><span>500+</span>Happy Customers</div>
+    </div>
+    <div class="ab-text rvr">
+      <div class="eye">Who We Are</div>
+      <h2 class="stitle">Your Trusted Store<br>in Benin City</h2>
+      <p>Welcome to <strong data-store-name>Pee Collections</strong> — your go-to provision store at <strong data-store-location>Evbuomoma Market, Benin City</strong>. We stock a wide range of quality Nigerian food items at prices that won't break the bank.</p>
+      <p>From freshly sourced garri and quality rice to unrefined palm oil, premium spices, and canned goods — we bring the very best of the market straight to you. Our customers trust us because we <strong>never compromise on quality or freshness.</strong></p>
+      <p>Walk into our store or send us a WhatsApp message and we'll sort you out fast. Bulk orders for restaurants, caterers, and families are always welcome!</p>
+      <div class="chips">
+        <div class="chip"><i class="fa-solid fa-circle-check"></i> Fresh Produce</div>
+        <div class="chip"><i class="fa-solid fa-tag"></i> Best Prices</div>
+        <div class="chip"><i class="fa-solid fa-truck-fast"></i> Quick Supply</div>
+        <div class="chip"><i class="fa-brands fa-whatsapp"></i> WhatsApp Orders</div>
+        <div class="chip"><i class="fa-solid fa-boxes-stacked"></i> Bulk Available</div>
+        <div class="chip"><i class="fa-solid fa-handshake"></i> Trusted Since 2022</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="sec">
+  <div class="ptbar">
+    <div>
+      <div class="eye">What We Sell</div>
+      <h2 class="stitle">Our Products</h2>
+      <p class="sdesc">Authentic Nigerian foodstuff at the best prices. Tap any product to add to your cart.</p>
+    </div>
+  </div>
+  <div class="filters" id="filterRow">
+    <button class="fb active" data-f="all"><i class="fa-solid fa-border-all"></i> All Items</button>
+    <button class="fb" data-f="grains"><i class="fa-solid fa-wheat-awn"></i> Grains &amp; Flour</button>
+    <button class="fb" data-f="oils"><i class="fa-solid fa-droplet"></i> Oils &amp; Spices</button>
+    <button class="fb" data-f="provisions"><i class="fa-solid fa-box-open"></i> Provisions</button>
+    <button class="fb" data-f="instock"><i class="fa-solid fa-circle-check"></i> In Stock Only</button>
+  </div>
+  <p class="pcnt">Showing <strong id="pnum">0</strong> products</p>
+  <div class="pgrid" id="pgrid"></div>
+</section>
+
+<!-- PROMO BANNER -->
+<div class="pw"><div class="promo rv">
+  <div>
+    <h3><i class="fa-solid fa-boxes-stacked"></i> Order in Bulk &amp; Save More</h3>
+    <p>Restaurants, caterers &amp; families — we offer special <strong>bulk pricing</strong>. Message us on WhatsApp!</p>
+  </div>
+  <a href="#" data-wa-link class="btn-g"><i class="fa-brands fa-whatsapp"></i> Get Bulk Quote</a>
+</div></div>
+
+<!-- WHY CHOOSE US -->
+<section id="why" class="sec">
+  <div style="text-align:center;max-width:580px;margin:0 auto 44px;">
+    <div class="eye rv" style="justify-content:center;">Why Choose Us</div>
+    <h2 class="stitle rv">The Pee Collections Difference</h2>
+  </div>
+  <div class="wgrid">
+    <div class="wcard rv"><span class="wico"><i class="fa-solid fa-leaf"></i></span><div class="wtitle">100% Fresh</div><p class="wdesc">Every item checked for freshness before it hits our shelves. Sourced from trusted farms.</p></div>
+    <div class="wcard rv" style="transition-delay:80ms"><span class="wico"><i class="fa-solid fa-tag"></i></span><div class="wtitle">Best Prices</div><p class="wdesc">We buy in bulk so you save more. Fair pricing guaranteed every single day.</p></div>
+    <div class="wcard rv" style="transition-delay:160ms"><span class="wico"><i class="fa-brands fa-whatsapp"></i></span><div class="wtitle">Fast WhatsApp Orders</div><p class="wdesc">Send your order on WhatsApp and we confirm and prepare it immediately.</p></div>
+    <div class="wcard rv" style="transition-delay:240ms"><span class="wico"><i class="fa-solid fa-boxes-stacked"></i></span><div class="wtitle">Bulk Orders Welcome</div><p class="wdesc">Special rates for restaurants, event planners, schools, and families.</p></div>
+    <div class="wcard rv" style="transition-delay:320ms"><span class="wico"><i class="fa-solid fa-handshake"></i></span><div class="wtitle">Trusted Since 2022</div><p class="wdesc">Over 500+ happy customers trust us for their monthly provision shopping.</p></div>
+    <div class="wcard rv" style="transition-delay:400ms"><span class="wico"><i class="fa-solid fa-location-dot"></i></span><div class="wtitle">Easy to Find</div><p class="wdesc">Right at Evbuomoma Market, Benin City — open 7 days a week.</p></div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="sstrip">
+  <div class="rv"><div class="ssnum">500+</div><div class="sslbl">Customers Served</div></div>
+  <div class="rv"><div class="ssnum">80+</div><div class="sslbl">Products</div></div>
+  <div class="rv"><div class="ssnum">3+</div><div class="sslbl">Years in Business</div></div>
+  <div class="rv"><div class="ssnum"><i class="fa-solid fa-star" style="font-size:1.8rem"></i> 5.0</div><div class="sslbl">Customer Rating</div></div>
+</div>
+
+<!-- REVIEWS -->
+<section id="reviews" class="sec">
+  <div class="eye rv">Customer Stories</div>
+  <h2 class="stitle rv">What Our Customers Say</h2>
+  <div class="rwrap rv">
+    <div class="rtrack" id="rtrack">
+      <div class="rcard"><div class="rstars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="rtext">Pee Collections never disappoints! I order my garri and egusi every month and the quality is always top notch. Highly recommended!</p><div class="rauth"><div class="rav">C</div><div><div class="rname">Chisom Eze</div><div class="rloc"><i class="fa-solid fa-location-dot"></i> Ugbowo, Benin City</div></div></div></div>
+      <div class="rcard"><div class="rstars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="rtext">The palm oil here is the real deal — fresh from the farm. Their prices are the best I've found in all of Benin City!</p><div class="rauth"><div class="rav">A</div><div><div class="rname">Adesua Eromosele</div><div class="rloc"><i class="fa-solid fa-location-dot"></i> Uselu, Benin City</div></div></div></div>
+      <div class="rcard"><div class="rstars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div><p class="rtext">Very responsive on WhatsApp. I placed an order and got my items quickly. The crayfish is properly dried — exactly what my banga soup needed!</p><div class="rauth"><div class="rav">O</div><div><div class="rname">Obinna Nwachukwu</div><div class="rloc"><i class="fa-solid fa-location-dot"></i> New Benin, Benin City</div></div></div></div>
+      <div class="rcard"><div class="rstars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="rtext">As a caterer, I need reliable bulk supply. Pee Collections gives me the best rates and always has full stock. God bless this business!</p><div class="rauth"><div class="rav">F</div><div><div class="rname">Fatima Okoro</div><div class="rloc"><i class="fa-solid fa-location-dot"></i> Ring Road, Benin City</div></div></div></div>
+      <div class="rcard"><div class="rstars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="rtext">Drove from Sapele just to buy here. The rice quality is superior — clean, no stones, and fresh. Their egusi is equally top class!</p><div class="rauth"><div class="rav">E</div><div><div class="rname">Emeka Nwosu</div><div class="rloc"><i class="fa-solid fa-location-dot"></i> Sapele, Delta State</div></div></div></div>
+      <div class="rcard"><div class="rstars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="rtext">The owner is very friendly and honest. That kind of integrity is rare in the market today! I'll keep coming back for all my provisions.</p><div class="rauth"><div class="rav">I</div><div><div class="rname">Ifeoma Obi</div><div class="rloc"><i class="fa-solid fa-location-dot"></i> Ikpoba Hill, Benin City</div></div></div></div>
+    </div>
+    <div class="rctrl">
+      <button class="rbtn" id="rprev"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="rbtn" id="rnext"><i class="fa-solid fa-chevron-right"></i></button>
+      <div class="rdots" id="rdots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section id="location" class="sec">
+  <div class="eye rv">Find Us</div>
+  <h2 class="stitle rv">Visit Our Store</h2>
+  <p class="sdesc rv">We are at Evbuomoma Market, Benin City. Use the map below for directions to our store.</p>
+  <div class="lgrid">
+    <div class="mapbox rvl">
+      <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=5.5637%2C6.2950%2C5.6437%2C6.3750&layer=mapnik&marker=6.3350%2C5.6037"
+        title="Evbuomoma Market" allowfullscreen="" loading="lazy" style="border:0;width:100%;height:360px;display:block;"></iframe>
+      <div class="maptag"><i class="fa-solid fa-location-dot"></i> Evbuomoma Market, Benin City</div>
+    </div>
+    <div class="lcards rvr">
+      <div class="lcard">
+        <div class="ltop"><div class="lico"><i class="fa-solid fa-location-dot"></i></div>
+          <div><div class="llbl">Address</div><div class="lval" data-store-location>Evbuomoma Market, Benin City</div><div class="lsub">Edo State, Nigeria</div></div>
+        </div>
+        <div class="lbtns">
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Evbuomoma+Market+Benin+City+Edo+State+Nigeria" target="_blank" rel="noopener" style="flex:1;display:block;">
+            <button class="dbtn" style="width:100%"><i class="fa-solid fa-map"></i> Get Directions</button>
+          </a>
+          <a href="#" data-wa-link style="flex:1;display:block;">
+            <button class="gdbtn" style="width:100%"><i class="fa-brands fa-whatsapp"></i> Ask Directions</button>
+          </a>
+        </div>
+      </div>
+      <div class="lcard">
+        <div class="ltop"><div class="lico"><i class="fa-solid fa-clock"></i></div><div><div class="llbl">Business Hours</div></div></div>
+        <table class="htable" id="htable">
+          <tr><td>Monday</td><td id="hrs-weekday">8:00am – 7:00pm</td></tr>
+          <tr><td>Tuesday</td><td>8:00am – 7:00pm</td></tr>
+          <tr><td>Wednesday</td><td>8:00am – 7:00pm</td></tr>
+          <tr><td>Thursday</td><td>8:00am – 7:00pm</td></tr>
+          <tr><td>Friday</td><td>8:00am – 7:00pm</td></tr>
+          <tr><td>Saturday</td><td id="hrs-sat">8:00am – 6:00pm</td></tr>
+          <tr><td>Sunday</td><td id="hrs-sun">10:00am – 4:00pm</td></tr>
+        </table>
+      </div>
+      <div class="lcard">
+        <div class="ltop"><div class="lico"><i class="fa-solid fa-phone"></i></div>
+          <div><div class="llbl">WhatsApp / Call</div><div class="lval" data-store-phone>08064603756</div><div class="lsub">Quick replies on WhatsApp</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="sec">
+  <div class="eye rv">Get In Touch</div>
+  <h2 class="stitle rv">Send Us a Message</h2>
+  <div class="cgrid">
+    <div class="cform rvl">
+      <div class="fg"><label class="flbl">Your Name</label><input type="text" class="finput" id="cn" placeholder="e.g. Chisom Eze"/></div>
+      <div class="fg"><label class="flbl">Phone Number</label><input type="tel" class="finput" id="cp" placeholder="e.g. 08012345678"/></div>
+      <div class="fg"><label class="flbl">What Do You Need?</label><textarea class="farea" id="cm" placeholder="Describe your order or question…"></textarea></div>
+      <button class="fsub" onclick="sendContactWA()"><i class="fa-brands fa-whatsapp"></i> Send via WhatsApp</button>
+    </div>
+    <div class="cside rvr">
+      <div class="cicard"><div class="ciico"><i class="fa-solid fa-location-dot"></i></div><div><div class="cilbl">Location</div><div class="cival" data-store-location>Evbuomoma Market, Benin City</div><div class="cisub">Edo State, Nigeria</div></div></div>
+      <div class="cicard"><div class="ciico"><i class="fa-solid fa-phone"></i></div><div><div class="cilbl">WhatsApp / Call</div><div class="cival" data-store-phone>08064603756</div><div class="cisub">Quick replies on WhatsApp</div></div></div>
+      <div class="cicard"><div class="ciico"><i class="fa-solid fa-clock"></i></div><div><div class="cilbl">Business Hours</div><div class="cival">Mon–Sat: 8am–7pm</div><div class="cisub">Sunday: 10am–4pm</div></div></div>
+      <div class="wacta">
+        <div class="wapulse"><i class="fa-brands fa-whatsapp"></i></div>
+        <h4>Chat on WhatsApp</h4>
+        <p>The fastest way to order. Tap below and we reply in minutes!</p>
+        <a href="#" data-wa-link><button class="waobtn"><i class="fa-brands fa-whatsapp"></i> Open WhatsApp Now</button></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="fgrid">
+    <div>
+      <div class="fbname" data-store-name>Pee <span>Collections</span></div>
+      <p class="fbdesc">Your trusted provision store at Evbuomoma Market, Benin City. Quality Nigerian food items at the best prices.</p>
+      <div class="fsocs">
+        <a href="#" data-wa-link class="soc"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" class="soc"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" class="soc"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="soc" id="footerCall"><i class="fa-solid fa-phone"></i></a>
+      </div>
+    </div>
+    <div class="fcol">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="#home"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+        <li><a href="#about"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+        <li><a href="#products"><i class="fa-solid fa-chevron-right"></i> Products</a></li>
+        <li><a href="#reviews"><i class="fa-solid fa-chevron-right"></i> Reviews</a></li>
+        <li><a href="#location"><i class="fa-solid fa-chevron-right"></i> Our Location</a></li>
+        <li><a href="#contact"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+      </ul>
+    </div>
+    <div class="fcol">
+      <h5>Categories</h5>
+      <ul>
+        <li><i class="fa-solid fa-wheat-awn"></i> Grains &amp; Rice</li>
+        <li><i class="fa-solid fa-circle-dot"></i> Beans &amp; Legumes</li>
+        <li><i class="fa-solid fa-droplet"></i> Oils &amp; Fats</li>
+        <li><i class="fa-solid fa-pepper-hot"></i> Spices &amp; Condiments</li>
+        <li><i class="fa-solid fa-jar"></i> Flour &amp; Swallows</li>
+        <li><i class="fa-solid fa-box-open"></i> Provisions &amp; Beverages</li>
+      </ul>
+    </div>
+    <div class="fcol">
+      <h5>Contact</h5>
+      <ul>
+        <li><i class="fa-solid fa-location-dot"></i> Evbuomoma Market</li>
+        <li><i class="fa-solid fa-city"></i> Benin City, Edo State</li>
+        <li><i class="fa-solid fa-phone"></i> <span data-store-phone>08064603756</span></li>
+        <li><i class="fa-solid fa-clock"></i> Mon–Sat: 8am–7pm</li>
+        <li><i class="fa-solid fa-clock"></i> Sunday: 10am–4pm</li>
+      </ul>
+    </div>
+  </div>
+  <div class="fbot">
+    <p class="fcopy">© <span id="yr"></span> <span data-store-name>Pee Collections</span> · Made with <span>❤️</span> for Benin City</p>
+    <a href="#" data-wa-link class="fwabtn"><i class="fa-brands fa-whatsapp"></i> Order on WhatsApp</a>
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="cmask" id="cmask"></div>
+<div class="cdrawer" id="cdrawer">
+  <div class="chead">
+    <div><span class="chtitle">My Cart</span><span class="chbadge" id="chbadge">0 items</span></div>
+    <button class="ccbtn" onclick="closeCart()"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <div class="cbody" id="cbody"></div>
+  <div class="cfoot" id="cfoot" style="display:none">
+    <div class="csrow"><span>Subtotal</span><span id="csub">₦0</span></div>
+    <div class="ctrow"><span class="ctlbl">Total</span><span class="ctamt" id="ctot">₦0</span></div>
+    <button class="ckbtn" onclick="checkoutWA()"><i class="fa-brands fa-whatsapp"></i> Generate &amp; Send Order</button>
+    <p class="cnote"><i class="fa-solid fa-circle-info"></i> Your order receipt image will be shared to WhatsApp automatically.</p>
+    <button class="clrbtn" onclick="clearCart()"><i class="fa-solid fa-trash"></i> Clear cart</button>
+  </div>
+</div>
+
+<!-- QUICK VIEW MODAL -->
+<div class="mmask" id="mmask">
+  <div class="mbox" id="mbox">
+    <button class="mx" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+    <div class="mimg" id="mimg"></div>
+    <div class="mcnt" id="mcnt"></div>
+  </div>
+</div>
+
+<!-- TOASTS -->
+<div id="toasts"></div>
+
+<!-- FLOATING WHATSAPP -->
+<a href="#" data-wa-link class="fwa" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<button class="bktop" id="bktop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- MOBILE CART BAR -->
+<div class="mcbar" id="mcbar">
+  <div class="mci"><span>Cart Total</span><strong id="mctot">₦0</strong></div>
+  <button class="mcobtn" onclick="checkoutWA()"><i class="fa-brands fa-whatsapp"></i> Generate &amp; Send Order</button>
+</div>
+
+<script src="assets/js/store.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
